@@ -113,6 +113,7 @@ func testMetadataBaseStack(t *testing.T, context spec.G, it spec.S) {
 				ContainSubstring("Package: curl"),
 				ContainSubstring("Package: git"),
 				ContainSubstring("Package: jq"),
+				ContainSubstring("Package: libatomic1"),
 				ContainSubstring("Package: libexpat1"),
 				ContainSubstring("Package: libgmp-dev"),
 				ContainSubstring("Package: libssl3t64"),
@@ -198,6 +199,7 @@ func testMetadataBaseStack(t *testing.T, context spec.G, it spec.S) {
 			Expect(image).To(HaveFileWithContent("/var/lib/dpkg/status", SatisfyAll(
 				ContainSubstring("Package: base-files"),
 				ContainSubstring("Package: ca-certificates"),
+				ContainSubstring("Package: libatomic1"),
 				ContainSubstring("Package: libc6"),
 				ContainSubstring("Package: libexpat1"),
 				ContainSubstring("Package: libssl3t64"),

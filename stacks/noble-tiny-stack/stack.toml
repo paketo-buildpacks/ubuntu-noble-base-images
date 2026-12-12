@@ -82,6 +82,7 @@ Signed-By: /usr/share/keyrings/ubuntu-archive-keyring.gpg
     packages = """\
     base-files \
     ca-certificates \
+    libatomic1 \
     libc6 \
     libssl3t64 \
     netbase \
